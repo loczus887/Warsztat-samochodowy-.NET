@@ -26,7 +26,7 @@ public class VehicleDto
     public string RegistrationNumber { get; set; } = string.Empty;
 
     [Required(ErrorMessage = "Rok produkcji jest wymagany")]
-    [Range(1900, 2100, ErrorMessage = "Podaj prawidłowy rok produkcji")]
+    [Range(1800, 2100, ErrorMessage = "Podaj prawidłowy rok produkcji")]
     [Display(Name = "Rok produkcji")]
     public int Year { get; set; }
 
